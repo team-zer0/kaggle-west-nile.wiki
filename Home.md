@@ -12,3 +12,11 @@ Spray data may only be useful as a geographical dummy variable, not to be incorp
 ## Research info
 
 [[West Nile Virus biology and epidemiology|biology]]
+
+## Data Sources
+
+[City of Chicago Data Portal](https://data.cityofchicago.org/)
+
+* Mapping stuff
+    * [Waterways](https://catalog.data.gov/dataset/waterways)
+    * [Weather Sensor Locations](https://catalog.data.gov/dataset/beach-water-and-weather-sensor-locations)
