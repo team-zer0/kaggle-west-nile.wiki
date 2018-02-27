@@ -26,6 +26,7 @@ Justin E. Harbison,1,2 Peter C. Corcoran,2 Amy Runde,2 Marlon Henry,2 Christophe
 https://www.ncbi.nlm.nih.gov/pubmed/23860989
 https://www.ncbi.nlm.nih.gov/pubmed/22353581
 https://www.ncbi.nlm.nih.gov/pubmed/23311394
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4213639/
 
 "We demonstrate that the spatial pattern of Culex abundance in catch basins is strongly influenced by environmental characteristics, resulting in significant variation across the urban landscape. Using regression and machine learning techniques, we described landscape features and microhabitat characteristics of four Chicago neighborhoods and examined the implications of these measures for larval abundance in adjacent catch basins. The important positive predictors of high larval abundance were aquatic ammonia, nitrates, and area of shrubs of height <1 m surrounding the catch basins, whereas pH and area of flowering shrub were negatively correlated with larval abundance. Tree density, particularly of arborvitae, maple, and pear, also positively influenced the distribution of Culex during the fruit-bearing periods and early senescent periods in August and September."
 
